@@ -1,0 +1,72 @@
+# config.example.yaml — sample settings (English)
+# Copy this file to config.yaml. Change the numbers and sizes to your own.
+# items: how many distinct designs you want per category. Any number works.
+
+theme: "Neon sea-city"
+language: "en"
+items_per_category: 50
+
+# Sizes are examples. Verify your own sizes before building.
+categories:
+  - name: phone
+    label: "Phone wallpaper"
+    width: 1080
+    height: 1920
+    aspect: "9:16"
+    folder: "phone"
+  - name: pc
+    label: "PC wallpaper"
+    width: 1920
+    height: 1080
+    aspect: "16:9"
+    folder: "pc"
+  - name: tablet
+    label: "Tablet wallpaper"
+    width: 2048
+    height: 2732
+    aspect: "3:4"
+    folder: "tablet"
+  - name: poster
+    label: "Poster"
+    width: 4961
+    height: 3508
+    aspect: "A3 landscape"
+    folder: "poster"
+  - name: facebook-cover
+    label: "Facebook cover"
+    width: 1640
+    height: 624
+    aspect: "1640:624"
+    folder: "facebook-cover"
+  - name: reels-cover
+    label: "Reels cover"
+    width: 1080
+    height: 1920
+    aspect: "9:16"
+    folder: "reels-cover"
+  - name: youtube-banner
+    label: "YouTube banner"
+    width: 2560
+    height: 1440
+    aspect: "16:9"
+    folder: "youtube-banner"
+  - name: tshirt
+    label: "T-shirt design and mockup"
+    width: 1600
+    height: 1600
+    aspect: "1:1"
+    folder: "tshirt"
+    needs_mockup: true
+  - name: sticker
+    label: "Sticker"
+    width: 2000
+    height: 2000
+    aspect: "1:1"
+    folder: "sticker"
+    transparent_png: true
+    white_border: true
+    needs_sheet: true
+
+# Do not guess price or contact details. Leave them blank, fill them in later.
+price: ""
+contact: ""

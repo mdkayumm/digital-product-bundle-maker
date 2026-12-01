@@ -20,6 +20,14 @@ from collections import defaultdict
 
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 
+# Script messages: Bengali by default, English with BUNDLE_LANG=en.
+LANG = os.environ.get("BUNDLE_LANG", "bn").lower()
+EN = LANG.startswith("en")
+
+
+def T(bn, en):
+    return en if EN else bn
+
 
 def parse_config(path):
     items = None
@@ -81,11 +89,11 @@ def main():
 
     problems = []
     hashes = defaultdict(list)
-    print(f"বান্ডেল: {bundle}")
+    print(f"{T('বান্ডেল', 'Bundle')}: {bundle}")
     for cat in categories:
         folder = os.path.join(bundle, cat["folder"])
         if not os.path.isdir(folder):
-            print(f"[X] {cat['folder']}: ফোল্ডার নেই")
+            print(f"[X] {cat['folder']}: {T('ফোল্ডার নেই', 'folder missing')}")
             problems.append(cat["folder"])
             continue
         files = sorted(
@@ -93,11 +101,11 @@ def main():
             if os.path.isfile(os.path.join(folder, f))
         )
         images = [f for f in files if os.path.splitext(f)[1].lower() in IMAGE_EXTS]
-        line = f"{cat['folder']}: {len(files)} ফাইল, {len(images)} ছবি"
+        line = f"{cat['folder']}: {len(files)} {T('ফাইল', 'files')}, {len(images)} {T('ছবি', 'images')}"
         if items:
-            line += f" (আশা: {items})"
+            line += f" ({T('আশা', 'expected')}: {items})"
             if len(images) != items:
-                line += "  <- সংখ্যা মেলেনি, দেখুন"
+                line += T("  <- সংখ্যা মেলেনি, দেখুন", "  <- count mismatch, check")
         print(line)
         for name in images:
             path = os.path.join(folder, name)
@@ -106,28 +114,28 @@ def main():
                 try:
                     with Image.open(path) as im:
                         if im.size != (cat["width"], cat["height"]):
-                            print(f"  [!] {name}: মাপ {im.size}, আশা "
+                            print(f"  [!] {name}: {T('মাপ', 'size')} {im.size}, {T('আশা', 'expected')} "
                                   f"{cat['width']}x{cat['height']}")
                 except Exception as exc:  # noqa: BLE001 - report and continue
-                    print(f"  [!] {name}: খোলা যায়নি: {exc}")
+                    print(f"  [!] {name}: {T('খোলা যায়নি', 'could not open')}: {exc}")
                     problems.append(path)
 
     dupes = {h: ps for h, ps in hashes.items() if len(ps) > 1}
     if dupes:
-        print("\nহুবহু ডুপ্লিকেট:")
+        print("\n" + T("হুবহু ডুপ্লিকেট:", "Exact duplicates:"))
         for paths in dupes.values():
             print("  " + " = ".join(paths))
             problems.extend(paths)
     else:
-        print("\nহুবহু ডুপ্লিকেট: নেই")
+        print("\n" + T("হুবহু ডুপ্লিকেট: নেই", "Exact duplicates: none"))
 
     if Image is None:
-        print("সতর্কতা: Pillow নেই, মাপ যাচাই হয়নি।")
+        print(T("সতর্কতা: Pillow নেই, মাপ যাচাই হয়নি।", "Warning: no Pillow, sizes not checked."))
 
     if problems:
-        print(f"\nসমস্যা: {len(problems)}টি। চোখে দেখে ঠিক করুন।")
+        print(T(f"\nসমস্যা: {len(problems)}টি। চোখে দেখে ঠিক করুন।", f"\nProblems: {len(problems)}. Fix by visual checking."))
         return 1
-    print("\nসংখ্যা, মাপ ও ডুপ্লিকেট যাচাই শেষ। চোখে দেখার যাচাই বাকি।")
+    print(T("\nসংখ্যা, মাপ ও ডুপ্লিকেট যাচাই শেষ। চোখে দেখার যাচাই বাকি।", "\nCount, size and duplicate check done. Visual checking remains."))
     return 0
 
 

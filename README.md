@@ -7,6 +7,8 @@ bundle on **any theme**, with **any number of items** per category.
 যাচাইয়ের স্ক্রিপ্ট, ক্যাপশন ও প্রচার ভিডিওর ছক। একই ধাপে যেকোনো বিষয়ে
 নতুন বান্ডেল বানানো যায়।
 
+ইংরেজি সংস্করণ: [README.en.md](README.en.md)। ইংরেজি ফাইল `en/` ফোল্ডারে।
+
 ## কাজের ধাপ
 
 1. **বিষয় ঠিক করুন।** `config.example.yaml` নকল করে নিজের `config.yaml`
@@ -68,6 +70,8 @@ bundle on **any theme**, with **any number of items** per category.
 ## ফোল্ডার
 
 ```text
+README.en.md                 ইংরেজি সংস্করণ
+en/                          ইংরেজি ফাইল (প্রম্পট, ছক, উদাহরণ)
 config.example.yaml          নিজের বান্ডেলের সেটিংসের নমুনা
 prompts/
   generation-prompts.md      প্রতি ক্যাটাগরির ছবির প্রম্পটের ছক

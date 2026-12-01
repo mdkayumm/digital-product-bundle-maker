@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Build a vertical promo video from a script, with zoom and fades.
 
-Requirements: ffmpeg, pango-view (for correct Bengali shaping) and a
-Bengali font such as Noto Sans Bengali. Pillow is used for insets.
+Requirements: ffmpeg, pango-view (for correct text shaping) and a font
+for the script language (such as Noto Sans Bengali for Bengali).
+Pillow is used for insets.
 
 Input: segments.json, a list of segments:
     {
-      "voice": "spoken Bengali text for this segment",
+      "voice": "spoken text for this segment, in the script language",
       "onscreen": ["line 1", "line 2"],
       "bg": "path/to/background.jpg",
       "inset": "path/to/product-image.jpg",        # optional

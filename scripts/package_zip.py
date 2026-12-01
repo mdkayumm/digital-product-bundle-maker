@@ -16,6 +16,14 @@ import zipfile
 
 SKIP = {".DS_Store", "__pycache__"}
 
+# Script messages: Bengali by default, English with BUNDLE_LANG=en.
+LANG = os.environ.get("BUNDLE_LANG", "bn").lower()
+EN = LANG.startswith("en")
+
+
+def T(bn, en):
+    return en if EN else bn
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -29,10 +37,10 @@ def main():
     args = ap.parse_args()
 
     if not args.yes:
-        print("জিপ বানাতে --yes লাগবে। অনুমতি ছাড়া জিপ বানানো যাবে না।")
+        print(T("জিপ বানাতে --yes লাগবে। অনুমতি ছাড়া জিপ বানানো যাবে না।", "Creating a zip needs --yes. No zip without permission."))
         return 2
     if os.path.exists(args.out) and not args.overwrite:
-        print(f"{args.out} আছে। --overwrite দিলে বদলানো হবে।")
+        print(T(f"{args.out} আছে। --overwrite দিলে বদলানো হবে।", f"{args.out} exists. Pass --overwrite to replace it."))
         return 2
     if args.verify:
         cmd = [sys.executable, os.path.join(os.path.dirname(__file__),
@@ -41,7 +49,7 @@ def main():
         if args.config:
             cmd += ["--config", args.config]
         if subprocess.run(cmd, check=False).returncode != 0:
-            print("যাচাই পাস হয়নি, জিপ বানানো হলো না।")
+            print(T("যাচাই পাস হয়নি, জিপ বানানো হলো না।", "Verification did not pass, no zip made."))
             return 1
 
     count = 0
@@ -53,7 +61,7 @@ def main():
                 path = os.path.join(root, name)
                 zf.write(path, os.path.relpath(path, args.bundle))
                 count += 1
-    print(f"জিপ: {args.out} ({count} ফাইল, {os.path.getsize(args.out)} বাইট)")
+    print(f"{T('জিপ', 'Zip')}: {args.out} ({count} {T('ফাইল', 'files')}, {os.path.getsize(args.out)} {T('বাইট', 'bytes')})")
     return 0
 
 
