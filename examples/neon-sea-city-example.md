@@ -1,17 +1,15 @@
-# উদাহরণ: নিওন সমুদ্র-শহর বান্ডেল
+# Example: neon sea-city bundle
 
-এটা একটা বানানো বান্ডেলের উদাহরণ। এই রিপোতে এর কোনো ফাইল নেই।
+This is an example of a built bundle. None of its files are in this repo.
 
-- বিষয়: নিওন সমুদ্র-শহর (সূর্যাস্ত, সমুদ্র, তালগাছ, নিওন শহর)।
-  আসল গেমের লোগো, চরিত্র বা ছবি ব্যবহার করা হয়নি।
-- প্রতি ক্যাটাগরিতে ৫০টি আলাদা নকশা: ফোন, পিসি, ট্যাবলেট,
-  পোস্টার, ফেসবুক কভার, রিলস কভার, ইউটিউব ব্যানার, টি-শার্ট,
-  স্টিকার।
-- ফোল্ডার: প্রতি ক্যাটাগরির একটাই ফোল্ডার। প্রচার ভিডিওর
-  আলাদা ফোল্ডার।
-- প্রচার: গবেষণা, তারপর ৮ ভাগের স্ক্রিপ্ট, তারপর ৬৩ সেকেন্ডের
-  খাড়া ভিডিও (জুম, ফেইড, বাংলা কণ্ঠ, পর্দায় বাংলা লেখা)।
-- দাম: ২৯৯ টাকা (উদাহরণ)। নিজের বান্ডেলের দাম নিজে ঠিক করুন।
-- ভুল ও ঠিক: একটা ছবিতে ঘরের গায়ে ধর্মীয় চিহ্ন পাওয়া গিয়েছিল।
-  সেই ছবি বদলে ঘর ছাড়া নতুন ছবি বসানো হয়েছিল। সব ক্যাটাগরি
-  আবার দেখা হয়েছিল। জিপ শুধু অনুমতি নিয়ে বানাতে হয়।
+- Theme: neon sea-city (sunset, sea, palm trees, neon city). No logo,
+  character or image from the real game was used.
+- 50 different designs per category: phone, PC, tablet, poster,
+  Facebook cover, Reels cover, YouTube banner, T-shirt, sticker.
+- Folders: one folder per category. A separate folder for promo videos.
+- Promo: research, then an 8-part script, then a 63-second portrait
+  video (zoom, fades, English voiceover, on-screen text).
+- Price: 299 BDT (example). Set your own bundle's price yourself.
+- Fault and fix: one image had a religious symbol on a house. That
+  image was replaced with a new one without the house. All categories
+  were checked again. A zip is made only with permission.

@@ -1,68 +1,68 @@
-# প্রচার ভিডিওর স্ক্রিপ্টের ছক (৮ ভাগ, প্রায় ১ মিনিট)
+# Promo-video script template (8 parts, about 1 minute)
 
-ভিডিও বানানোর আগে গবেষণা করুন, তারপর স্ক্রিপ্ট লিখুন, তারপর স্ক্রিপ্ট
-অনুযায়ী ভিডিও বানান। খাড়া ৯:১৬, বাংলা কণ্ঠ, পর্দায় বাংলা লেখা।
-দাম ও যোগাযোগ আন্দাজে লিখবেন না।
+Research first, then write the script, then make the video to the script.
+Portrait 9:16, English voiceover, on-screen English text. Do not guess
+the price or contact details.
 
-## ১. হুক — চাহিদা
+## 1. Hook — demand
 
-`{theme}`-এর উন্মাদনা এখন সবার মুখে। [চাহিদার এক লাইন]। আর এই
-চাহিদাই আপনার সুযোগ।
+Everyone is talking about `{theme}` right now. [One line about the
+demand.] And that demand is your opportunity.
 
-পর্দা: `{theme}`-এর উন্মাদনা এখন সবার মুখে
+On screen: Everyone is talking about `{theme}`
 
-## ২. আসল নকশা
+## 2. Original designs
 
-এই বান্ডেলের নকশাগুলো নতুন করে আঁকা আসল নকশা, আসল গেম বা সিনেমার
-ছবি নয়। প্রতি ক্যাটাগরিতে `{items}`টি করে আলাদা নকশা, একবার কিনলেই
-সব ফাইল আপনার।
+This bundle's designs are newly drawn originals, not images from the
+real game or film. `{items}` different designs per category, and one
+purchase gets you every file.
 
-পর্দা: আসল নকশা, `{items}`টি করে প্রতি ক্যাটাগরিতে
+On screen: Original designs, `{items}` per category
 
-## ৩. ফোন
+## 3. Phone
 
-ফোনের জন্য `{items}`টি খাড়া ওয়ালপেপার। [ফোনের ২-৩টি দৃশ্যের নাম]।
+`{items}` portrait wallpapers for phones. [Name 2–3 phone scenes.]
 
-পর্দা: ফোনের ওয়ালপেপার: `{items}`টি
+On screen: Phone wallpapers: `{items}`
 
-## ৪. পিসি ও ট্যাবলেট
+## 4. PC and tablet
 
-পিসি আর ট্যাবলেটের জন্য `{items}`টি করে বড় মাপের নকশা। ঝাপসা নয়,
-বড় স্ক্রিনেও পরিষ্কার।
+`{items}` large designs each for PC and tablet. No blur, sharp even on
+a big screen.
 
-পর্দা: পিসি ও ট্যাবলেট: `{items}`টি করে
+On screen: PC and tablet: `{items}` each
 
-## ৫. পোস্টার ও কভার
+## 5. Posters and covers
 
-পোস্টার, ফেসবুক কভার, রিলস কভার আর ইউটিউব ব্যানার, প্রতিটি
-`{items}`টি করে। নাম বসানোর জায়গা খালি রাখা হয়েছে।
+Posters, Facebook covers, Reels covers and YouTube banners, `{items}`
+each. Space for a name is kept empty.
 
-পর্দা: পোস্টার ও কভার: `{items}`টি করে
+On screen: Posters and covers: `{items}` each
 
-## ৬. টি-শার্ট ও স্টিকার
+## 6. T-shirts and stickers
 
-টি-শার্টের `{items}`টি নকশা আর মকআপ, ছাপুন আর বিক্রি শুরু করুন।
-সঙ্গে `{items}`টি স্টিকার, সাদা কিনারাসহ।
+`{items}` T-shirt designs and mockups — print and start selling.
+Plus `{items}` stickers with a white edge.
 
-পর্দা: টি-শার্ট মকআপ ও স্টিকার: `{items}`টি করে
+On screen: T-shirt mockups and stickers: `{items}` each
 
-## ৭. ব্যবহার ও আয়
+## 7. Use and earn
 
-ফোনে ব্যবহার করুন, পেজে আপলোড করুন, টি-শার্টে ছাপুন, পোস্টার
-বানান। এক বান্ডেল, অনেকভাবে আয়।
+Use it on your phone, upload it to your page, print it on T-shirts,
+make posters. One bundle, many ways to earn.
 
-পর্দা: ছাপুন, আপলোড করুন, বিক্রি করুন
+On screen: Print, upload, sell
 
-## ৮. শেষ কথা
+## 8. Closing
 
-দেরি করবেন না, চাহিদা এখনই সবচেয়ে বেশি। পুরো বান্ডেল পেতে এখনই
-ইনবক্সে মেসেজ করুন।
+Do not wait — demand is highest right now. Message the inbox now to
+get the full bundle.
 
-পর্দা: পুরো বান্ডেল পেতে ইনবক্সে মেসেজ করুন
+On screen: Message the inbox for the full bundle
 
-## ভিডিওর নিয়ম
+## Video rules
 
-- কথা বললেই সেই পণ্যের ছবি সামনে আসবে।
-- জুম ও ফেইড ট্রানজিশন রাখুন, ছবি স্থির রাখবেন না।
-- পর্দার লেখা এমন রাখুন, যাতে শব্দ ছাড়াও বোঝা যায়।
-- আসল গেম বা সিনেমার লোগো, চরিত্র, ছবি ভিডিওতে ব্যবহার করবেন না।
+- When a product is spoken about, that product's image comes to the front.
+- Keep zoom and fade transitions; do not leave images still.
+- Keep on-screen text so the video reads without sound.
+- Do not use the real game or film's logo, characters or images in the video.

@@ -1,48 +1,46 @@
-# যাচাইয়ের তালিকা
+# Verification checklist
 
-জমা দেওয়ার আগে প্রতিটি ঘরে টিক দিন। একটাও বাকি থাকলে বান্ডেল
-সম্পূর্ণ বলা যাবে না।
+Tick every box before delivery. If even one is left, the bundle is not
+complete.
 
-## শুরুর আগে
+## Before starting
 
-- [ ] ক্যাটাগরির তালিকা, প্রতি ক্যাটাগরিতে কতটি নকশা, প্রতিটি
-      ফরম্যাটের আসল মাপ ও ফোল্ডারের গঠন লিখে অনুমোদন নেওয়া হয়েছে।
-- [ ] ধাঁচ, মকআপের ধরন (ছবির মতো না আঁকা), ফ্রেমের মতো অনিশ্চিত
-      সিদ্ধান্ত আগেই নেওয়া হয়েছে।
+- [ ] The category list, how many designs per category, each format's
+      native size and the folder layout are written down and approved.
+- [ ] Undecided choices are settled first: style, mockup type (photo-like
+      or drawn), frames.
 
-## বানানোর সময়
+## While building
 
-- [ ] একটা ক্যাটাগরি বানিয়ে পুরো যাচাই করা হয়েছে, অনুমোদন পেয়ে
-      বাকিগুলো বানানো হয়েছে।
-- [ ] প্রতিটি নকশা তার নিজের ফরম্যাটের আসল মাপে বানানো হয়েছে।
-- [ ] কাটা, টানা, ব্লার ভরাট বা ছোট ছবি বড় করা হয়নি।
-- [ ] একই নকশা উল্টে, রং বদলে, কেটে বা অন্য মাপে দিয়ে আলাদা
-      নকশা বলে গোনা হয়নি।
+- [ ] One category is built and fully verified; the rest are built only
+      after approval.
+- [ ] Every design is built at its own format's native size.
+- [ ] Nothing is cropped, stretched, blur-filled or upscaled.
+- [ ] The same design is not counted as a new design by flipping it,
+      changing its colours, cropping it or giving it another size.
 
-## প্রতিটি ফাইল দেখে
+## Checking every file
 
-- [ ] প্রতিটি ফাইল পুরো মাপে খুলে দেখা হয়েছে: বিষয়, কিনারা,
-      লেখা, লোগো, চিহ্ন।
-- [ ] কোনো ধর্মের চিহ্ন ভবন, ঘর বা বস্তুর গায়ে সাইন হিসেবে নেই।
-- [ ] কোনো ফাইলের গুরুত্বপূর্ণ অংশ কিনারায় কাটা পড়েনি, ফ্রেমে
-      ঢাকা পড়েনি।
-- [ ] প্রতিটি মকআপ আসল নকশার সঙ্গে পাশাপাশি মিলিয়ে দেখা হয়েছে:
-      আকৃতি, জায়গা, রং একই।
-- [ ] স্টিকার স্বচ্ছ পিএনজি, সাদা কিনারা ঠিক আছে, এ৪ শিট আছে।
+- [ ] Every file is opened at full size and checked: subject, edges,
+      text, logos, symbols.
+- [ ] No religious symbol appears as a sign on a building, house or object.
+- [ ] No important part of a file is cut off at an edge or covered by a frame.
+- [ ] Every mockup is compared side by side with the master design:
+      shape, position and colours match.
+- [ ] Stickers are transparent PNGs, the white edge is intact, and the
+      A4 sheet exists.
 
-## সংখ্যা ও ফোল্ডার
+## Counts and folders
 
-- [ ] `verify_bundle.py` দিয়ে সংখ্যা, মাপ ও হুবহু ডুপ্লিকেট যাচাই
-      করা হয়েছে।
-- [ ] প্রতি ক্যাটাগরির ফাইল সেই ক্যাটাগরির একটাই ফোল্ডারে আছে,
-      ব্যাচের আলাদা ফোল্ডার নেই।
-- [ ] যে ফাইল বাদ পড়েছে, শুধু সেটাই বদলানো হয়েছে। ভালো ফাইল
-      মুছা হয়নি।
+- [ ] Counts, sizes and exact duplicates are checked with
+      `verify_bundle.py`.
+- [ ] Each category's files are in that category's single folder; there
+      is no separate folder per batch.
+- [ ] Only the rejected file is replaced. Good files are not deleted.
 
-## জমা
+## Delivery
 
-- [ ] সব ক্যাটাগরি যাচাই শেষ হয়েছে।
-- [ ] জিপ বানানোর অনুমতি নেওয়া হয়েছে, তবেই একটাই জিপ বানানো
-      হয়েছে।
-- [ ] জমার বার্তায় ঠিক করা ভুল ও এখনো অনিশ্চিত বিষয় plainly
-      লেখা হয়েছে।
+- [ ] Every category is verified.
+- [ ] Permission for the zip is obtained, and only then is a single zip made.
+- [ ] The delivery message plainly states the faults fixed and anything
+      still undecided.

@@ -1,94 +1,97 @@
-# ডিজিটাল প্রোডাক্ট বান্ডেল মেকার
+# Digital Product Bundle Maker
 
 Digital Product Bundle Maker — plan, verify and promote a digital product
 bundle on **any theme**, with **any number of items** per category.
 
-এই রিপোতে কোনো ছবি বা বান্ডেল ফাইল নেই। এখানে আছে কাজের ধাপ, প্রম্পট,
-যাচাইয়ের স্ক্রিপ্ট, ক্যাপশন ও প্রচার ভিডিওর ছক। একই ধাপে যেকোনো বিষয়ে
-নতুন বান্ডেল বানানো যায়।
+This repo contains no images or bundle files. It holds the workflow, prompts,
+verification scripts, captions and a promo-video template. The same steps
+work for a new bundle on any theme.
 
-ইংরেজি সংস্করণ: [README.en.md](README.en.md)। ইংরেজি ফাইল `en/` ফোল্ডারে।
+Bengali version: [README.bn.md](README.bn.md). Bengali docs are in `bn/`.
 
-## কাজের ধাপ
+## Workflow
 
-1. **বিষয় ঠিক করুন।** `config.example.yaml` নকল করে নিজের `config.yaml`
-   বানান। বিষয়, ভাষা, প্রতি ক্যাটাগরিতে কতটি নকশা চান, আর প্রতিটি
-   ফরম্যাটের আসল মাপ লিখুন। সংখ্যা ৫০ হতেই হবে, এমন কোনো নিয়ম নেই।
-2. **নমুনা আগে।** একটা ক্যাটাগরি বানিয়ে পুরো যাচাই করুন, অনুমোদন পেলে
-   বাকিগুলো বানান। ধাঁচ, মকআপের ধরন, ফ্রেমের মতো সিদ্ধান্ত আগেই নিন।
-3. **আসল মাপে বানান।** প্রতিটি নকশা তার নিজের ফরম্যাটের আসল মাপে
-   বানান। কাটা, টানা, ব্লার ভরাট বা ছোট ছবি বড় করে আসল মাপ বলে
-   চালানো যাবে না। একই নকশা অন্য মাপে দিলে সেটা আলাদা নকশা নয়।
-4. **প্রতিটি ফাইল দেখে যাচাই করুন।** `scripts/verify_bundle.py` দিয়ে
-   সংখ্যা, মাপ ও হুবহু ডুপ্লিকেট দেখুন। তারপর প্রতিটি ছবি পুরো মাপে
-   চোখে দেখুন। মকআপ আর আসল নকশা পাশাপাশি মিলিয়ে দেখুন।
-   যাচাইয়ের পুরো তালিকা: `templates/checklist.md`।
-5. **এক ফোল্ডার, এক ক্যাটাগরি।** প্রতি ক্যাটাগরির সব ফাইল সেই
-   ক্যাটাগরির একটাই ফোল্ডারে রাখুন। ব্যাচের আলাদা ফোল্ডার বানাবেন না।
-6. **প্রচার ভিডিও: গবেষণা, তারপর স্ক্রিপ্ট, তারপর ভিডিও।**
-   `prompts/promo-script-template.md` দিয়ে স্ক্রিপ্ট লিখুন। কণ্ঠসহ
-   ভিডিও বানান, পর্দায় লেখা রাখুন যাতে শব্দ ছাড়াও বোঝা যায়।
-   কথা বললেই সেই পণ্যের ছবি সামনে আসবে।
-7. **জিপ শেষে, অনুমতি নিয়ে।** সব ক্যাটাগরি যাচাই শেষ হলে, অনুমতি
-   পেলে তবেই একটাই জিপ বানান (`scripts/package_zip.py`)।
+1. **Fix the theme.** Copy `config.example.yaml` (or `bn/config.example.yaml`
+   for Bengali) to your own `config.yaml`. Write the theme, language, how
+   many designs you want per category, and each format's native size. There
+   is no rule that the number must be 50.
+2. **Sample first.** Build one category, verify it fully, and only build
+   the rest after approval. Decide style, mockup type and frames up front.
+3. **Build at native size.** Build every design at its own format's native
+   size. No cropping, stretching, blur fill, or upscaling a small image and
+   calling it native. The same design at another size is not a new design.
+4. **Check every file by eye.** Use `scripts/verify_bundle.py` for counts,
+   sizes and exact duplicates. Then open every image at full size and look
+   at it. Compare each mockup side by side with the master design.
+   Full checklist: `templates/checklist.md`.
+5. **One folder, one category.** Keep all files of a category in that
+   category's single folder. Do not make a separate folder per batch.
+6. **Promo video: research, then script, then video.**
+   Write the script with `prompts/promo-script-template.md`. Make the
+   video with voiceover and on-screen text, so it reads without sound.
+   When a product is spoken about, that product's image comes to the front.
+7. **Zip last, with permission.** Only after every category passes
+   verification, and only with permission, make a single zip
+   (`scripts/package_zip.py`).
 
-## ক্যাটাগরির উদাহরণ
+## Example categories
 
-`config.example.yaml`-এর মাপগুলো উদাহরণ। বানানোর আগে নিজের মাপ যাচাই
-করে নিন।
+Sizes in `config.example.yaml` are examples. Verify your own sizes
+before building.
 
-| ক্যাটাগরি | উদাহরণ মাপ | অনুপাত |
+| Category | Example size | Aspect |
 |---|---|---|
-| ফোন ওয়ালপেপার | 1080 × 1920 | 9:16 |
-| পিসি ওয়ালপেপার | 1920 × 1080 | 16:9 |
-| ট্যাবলেট ওয়ালপেপার | 2048 × 2732 | 3:4 |
-| পোস্টার | এ৩ / এ৪ ছাপার মাপ | আড়াআড়ি বা খাড়া |
-| ফেসবুক কভার | 1640 × 624 | 820 × 312-সহ |
-| রিলস কভার | 1080 × 1920 | 9:16 |
-| ইউটিউব ব্যানার | 2560 × 1440 | 16:9 |
-| টি-শার্ট নকশা ও মকআপ | নকশা + মিলে যাওয়া মকআপ | বর্গাকার |
-| স্টিকার | স্বচ্ছ পিএনজি, সাদা কিনারা + এ৪ শিট | আলাদা ফাইল |
+| Phone wallpaper | 1080 × 1920 | 9:16 |
+| PC wallpaper | 1920 × 1080 | 16:9 |
+| Tablet wallpaper | 2048 × 2732 | 3:4 |
+| Poster | A3 / A4 print size | Landscape or portrait |
+| Facebook cover | 1640 × 624 | incl. 820 × 312 |
+| Reels cover | 1080 × 1920 | 9:16 |
+| YouTube banner | 2560 × 1440 | 16:9 |
+| T-shirt design and mockup | Design + matching mockup | Square |
+| Sticker | Transparent PNG, white edge + A4 sheet | Separate files |
 
-## নিয়ম
+## Rules
 
-- **আসল নকশাই শুধু।** অন্যের লোগো, চরিত্রের মুখ, গেম বা সিনেমার
-  আসল ছবি, পোস্টারের নকল ব্যবহার করা যাবে না। ধাঁচ থেকে অনুপ্রেরণা
-  নেওয়া যায়, আসল জিনিস নকল করা যায় না।
-- **কোনো ধর্মের চিহ্ন বা অবমাননা নয়।** কোনো ধর্মের চিহ্ন ভবন, ঘর বা
-  বস্তুর গায়ে সাইন হিসেবে ব্যবহার করা যাবে না।
-- **দাম ও যোগাযোগ আন্দাজে নয়।** দাম, পেজের নাম, নম্বর — যা জানা নেই,
-  তা ফাঁকা রাখুন। ক্যাপশনে দামের জায়গায় `[এখানে দাম লিখুন]` লিখুন।
-- **ভুল ফাইল সরান, ভালো ফাইল রাখুন।** যাচাইয়ে যে ফাইল বাদ পড়বে,
-  শুধু সেটাই বদলান। আগের ভালো কাজ মুছবেন না।
+- **Original artwork only.** No copied logo, character face, game or film
+  screenshot, or poster copy. Inspiration from a style is fine; copying
+  the real thing is not.
+- **No religious symbol or disrespect.** No religious symbol may be used
+  as a sign on a building, house or object, for any religion.
+- **No guessed price or contact.** Leave price, page name and number blank
+  when unknown. In captions write `[write the price here]`.
+- **Replace only the failed file, keep the good work.** When verification
+  rejects a file, replace only that one. Do not delete earlier good work.
 
-## দাম
+## Price
 
-দাম বাজারের উপর নির্ভর করে, কোনো নির্দিষ্ট দাম এই রিপো ঠিক করে দেয় না।
-একটা উদাহরণ: বাংলাদেশে ফেসবুকে বিক্রির জন্য প্রথমে ১৯৯ টাকা, পরে
-নিয়মিত ২৯৯ টাকা রাখা হয়েছিল। নিজের বান্ডেলের দাম নিজে ঠিক করুন।
+Price depends on the market; this repo fixes no price. One example: for
+Facebook sales in Bangladesh, 199 BDT at launch, then 299 BDT regular.
+Set your own bundle's price yourself.
 
-## ফোল্ডার
+## Folders
 
 ```text
-README.en.md                 ইংরেজি সংস্করণ
-en/                          ইংরেজি ফাইল (প্রম্পট, ছক, উদাহরণ)
-config.example.yaml          নিজের বান্ডেলের সেটিংসের নমুনা
+README.md                    this file (English, primary)
+README.bn.md                 Bengali version
+config.example.yaml          sample settings (English)
+bn/                          Bengali files (prompts, templates, example)
 prompts/
-  generation-prompts.md      প্রতি ক্যাটাগরির ছবির প্রম্পটের ছক
-  promo-script-template.md   প্রচার ভিডিওর স্ক্রিপ্টের ছক
+  generation-prompts.md      image-prompt templates per category
+  promo-script-template.md   promo-video script template
 templates/
-  caption-template.md        ফেসবুক ও রিলস ক্যাপশনের ছক
-  checklist.md               যাচাইয়ের তালিকা
+  caption-template.md        Facebook and Reels caption templates
+  checklist.md               verification checklist
 scripts/
-  verify_bundle.py           সংখ্যা, মাপ, হুবহু ডুপ্লিকেট যাচাই
-  make_contact_sheet.py      চোখে দেখার জন্য কন্টাক্ট শিট
-  build_promo_video.py       জুম, ফেইড ও কণ্ঠসহ প্রচার ভিডিও
-  package_zip.py             যাচাই শেষে একটাই জিপ
+  verify_bundle.py           counts, sizes, exact duplicates
+  make_contact_sheet.py      contact sheets for visual checking
+  build_promo_video.py       promo video with zoom, fades and voice
+  package_zip.py             one zip, after verification
 examples/
-  neon-sea-city-example.md   একটা বানানো বান্ডেলের উদাহরণ
+  neon-sea-city-example.md   a built bundle, as an example
 ```
 
-## স্ক্রিপ্ট চালানো
+## Running the scripts
 
 ```sh
 python3 scripts/verify_bundle.py --bundle ./my-bundle --config config.yaml
@@ -96,9 +99,12 @@ python3 scripts/make_contact_sheet.py --bundle ./my-bundle --out ./sheets
 python3 scripts/package_zip.py --bundle ./my-bundle --out bundle.zip --yes
 ```
 
-প্রচার ভিডিও বানাতে `ffmpeg` আর বাংলা লেখার জন্য `pango-view` লাগে।
-বিস্তারিত: `scripts/build_promo_video.py`-এর উপরের মন্তব্য দেখুন।
+Script messages are in English by default. Set `BUNDLE_LANG=bn` for Bengali.
 
-## লাইসেন্স
+Building the promo video needs `ffmpeg` and `pango-view` for correct text
+shaping. Details: see the comment at the top of
+`scripts/build_promo_video.py`.
 
-এমআইটি লাইসেন্স। `LICENSE` ফাইল দেখুন।
+## License
+
+MIT License. See the `LICENSE` file.

@@ -20,8 +20,8 @@ from collections import defaultdict
 
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 
-# Script messages: Bengali by default, English with BUNDLE_LANG=en.
-LANG = os.environ.get("BUNDLE_LANG", "bn").lower()
+# Script messages: English by default, Bengali with BUNDLE_LANG=bn.
+LANG = os.environ.get("BUNDLE_LANG", "en").lower()
 EN = LANG.startswith("en")
 
 

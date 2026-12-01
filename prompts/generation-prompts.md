@@ -1,9 +1,10 @@
-# ছবি বানানোর প্রম্পটের ছক
+# Image-generation prompt templates
 
-`{theme}`, `{aspect}`, `{width}`, `{height}`, `{number}` জায়গায় নিজের
-মান বসান। প্রতিটি নকশার জন্য আলাদা বিষয়বস্তু দিন, যাতে ডুপ্লিকেট না হয়।
+Fill in `{theme}`, `{aspect}`, `{width}`, `{height}` and `{number}` with
+your own values. Give every design a different subject, so there are no
+duplicates.
 
-## সব ক্যাটাগরির সাধারণ নিয়ম
+## Rules shared by all categories
 
 ```text
 Original artwork only, in the style of {theme}. Native {aspect} composition,
@@ -14,66 +15,66 @@ on any building, house or object. Design number {number} of the set:
 a different subject from every other design in this category.
 ```
 
-## ফোন ও রিলস কভার (খাড়া 9:16)
+## Phone and Reels cover (portrait 9:16)
 
 ```text
 {theme} vertical wallpaper, native 9:16, {width} x {height}. One clear
 scene, subject in the middle, full vertical frame, no cropping.
-Design {number}: [এখানে আলাদা দৃশ্য লিখুন]।
+Design {number}: [write a different scene here].
 ```
 
-## পিসি (আড়াআড়ি 16:9)
+## PC (landscape 16:9)
 
 ```text
 {theme} desktop wallpaper, native 16:9, {width} x {height}. Wide scene,
 sharp at full size, no blur fill, no upscaling. Design {number}:
-[এখানে আলাদা দৃশ্য লিখুন]।
+[write a different scene here].
 ```
 
-## ট্যাবলেট (3:4)
+## Tablet (3:4)
 
 ```text
 {theme} tablet wallpaper, native 3:4, {width} x {height}. Design {number}:
-[এখানে আলাদা দৃশ্য লিখুন]।
+[write a different scene here].
 ```
 
-## পোস্টার
+## Poster
 
 ```text
 {theme} poster artwork, print size, full design inside the page, nothing
-cut off. Design {number}: [এখানে আলাদা দৃশ্য লিখুন]। Keep the middle
+cut off. Design {number}: [write a different scene here]. Keep the middle
 clear if text will be added later.
 ```
 
-## ফেসবুক কভার ও ইউটিউব ব্যানার
+## Facebook cover and YouTube banner
 
 ```text
 {theme} cover/banner, native size {width} x {height}. Keep the middle
-empty for a name and text. Design {number}: [এখানে আলাদা দৃশ্য লিখুন]।
+empty for a name and text. Design {number}: [write a different scene here].
 ```
 
-## টি-শার্ট
+## T-shirt
 
-নকশা আর মকআপ একই মাস্টার ছবি থেকে বানান।
+Build the design and the mockup from the same master image.
 
 ```text
 T-shirt print design, {theme}, square, flat colours, thick clean outline.
-Design {number}: [এখানে আলাদা বিষয় লিখুন]।
+Design {number}: [write a different subject here].
 ```
 
-মকআপ:
+Mockup:
 
 ```text
 T-shirt mockup showing exactly this design, same shape, same colours,
 same position. Do not redraw or change the design on the shirt.
 ```
 
-## স্টিকার
+## Sticker
 
 ```text
 Sticker design, {theme}, transparent background, intact white border
-around the whole shape. Design {number}: [এখানে আলাদা বিষয় লিখুন]।
+around the whole shape. Design {number}: [write a different subject here].
 ```
 
-সব স্টিকার শেষ হলে এক পাতার শিট বানান: সব স্টিকার এক এ৪ পাতায়,
-প্রতিটি আলাদা, কাটার জায়গাসহ।
+When all stickers are done, make a one-page sheet: all stickers on one A4
+page, each separate, with cutting space.

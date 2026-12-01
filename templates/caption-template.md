@@ -1,33 +1,34 @@
-# ক্যাপশনের ছক
+# Caption templates
 
-`{theme}`, `{items}`, দাম ও যোগাযোগের জায়গায় নিজের মান বসান।
-দাম ও যোগাযোগ জানা না থাকলে ফাঁকা রাখুন, আন্দাজে লিখবেন না।
+Fill in `{theme}`, `{items}`, price and contact details with your own
+values. If price or contact details are unknown, leave them blank —
+do not guess.
 
-## ফেসবুক পোস্টের ক্যাপশন
+## Facebook post caption
 
-একই ওয়ালপেপারে ক্লান্ত?
+Tired of the same wallpaper?
 
-`{theme}`-এর আলো, সমুদ্র আর শহর — এখন আপনার ফোন, কম্পিউটার ও
-ট্যাবলেটে।
+The light, sea and city of `{theme}` — now on your phone, computer and
+tablet.
 
-এই বান্ডেলে প্রতি ক্যাটাগরিতে `{items}`টি করে আলাদা নকশা আছে: ফোন
-ওয়ালপেপার, পিসি ওয়ালপেপার, ট্যাবলেট ওয়ালপেপার, পোস্টার, ফেসবুক
-কভার, রিলস কভার, ইউটিউব ব্যানার, টি-শার্টের নকশা ও মকআপ, স্টিকার।
+This bundle has `{items}` different designs per category: phone
+wallpapers, PC wallpapers, tablet wallpapers, posters, Facebook covers,
+Reels covers, YouTube banners, T-shirt designs and mockups, stickers.
 
-সব ফাইল প্রিন্ট ও ব্যবহারের জন্য তৈরি।
+All files are ready to print and use.
 
-পুরো বান্ডেল পেতে ইনবক্সে মেসেজ করুন।
+Message the inbox to get the full bundle.
 
-দাম: [এখানে দাম লিখুন]
-যোগাযোগ: [এখানে পেজের নাম বা নম্বর লিখুন]
+Price: [write the price here]
+Contact: [write the page name or number here]
 
-## রিলসের ছোট ক্যাপশন
+## Short Reels caption
 
-`{items}`টি করে আলাদা নকশা। ফোন, পিসি, ট্যাবলেট, পোস্টার, কভার,
-টি-শার্ট ও স্টিকার — এক বান্ডেলে। পুরো বান্ডেল পেতে ইনবক্সে মেসেজ
-করুন।
+`{items}` different designs each. Phone, PC, tablet, posters, covers,
+T-shirts and stickers — in one bundle. Message the inbox to get the
+full bundle.
 
-## হ্যাশট্যাগ
+## Hashtags
 
-নিজের বিষয়ের হ্যাশট্যাগ বসান। উদাহরণ: #ওয়ালপেপার
-#ফোনওয়ালপেপার #ডিজিটালবান্ডেল #বাংলাদেশ
+Use hashtags for your own theme. Examples: #wallpaper
+#phonewallpaper #digitalbundle #neonart

@@ -1,0 +1,72 @@
+# config.example.yaml — নমুনা সেটিংস
+# এই ফাইল নকল করে config.yaml বানান। সংখ্যা ও মাপ নিজের মতো বদলান।
+# items: প্রতি ক্যাটাগরিতে কতটি আলাদা নকশা চান। যেকোনো সংখ্যা চলবে।
+
+theme: "নিওন সমুদ্র-শহর"
+language: "bn"
+items_per_category: 50
+
+# মাপগুলো উদাহরণ। বানানোর আগে নিজের মাপ যাচাই করে নিন।
+categories:
+  - name: phone
+    label: "ফোন ওয়ালপেপার"
+    width: 1080
+    height: 1920
+    aspect: "9:16"
+    folder: "phone"
+  - name: pc
+    label: "পিসি ওয়ালপেপার"
+    width: 1920
+    height: 1080
+    aspect: "16:9"
+    folder: "pc"
+  - name: tablet
+    label: "ট্যাবলেট ওয়ালপেপার"
+    width: 2048
+    height: 2732
+    aspect: "3:4"
+    folder: "tablet"
+  - name: poster
+    label: "পোস্টার"
+    width: 4961
+    height: 3508
+    aspect: "A3 landscape"
+    folder: "poster"
+  - name: facebook-cover
+    label: "ফেসবুক কভার"
+    width: 1640
+    height: 624
+    aspect: "1640:624"
+    folder: "facebook-cover"
+  - name: reels-cover
+    label: "রিলস কভার"
+    width: 1080
+    height: 1920
+    aspect: "9:16"
+    folder: "reels-cover"
+  - name: youtube-banner
+    label: "ইউটিউব ব্যানার"
+    width: 2560
+    height: 1440
+    aspect: "16:9"
+    folder: "youtube-banner"
+  - name: tshirt
+    label: "টি-শার্ট নকশা ও মকআপ"
+    width: 1600
+    height: 1600
+    aspect: "1:1"
+    folder: "tshirt"
+    needs_mockup: true
+  - name: sticker
+    label: "স্টিকার"
+    width: 2000
+    height: 2000
+    aspect: "1:1"
+    folder: "sticker"
+    transparent_png: true
+    white_border: true
+    needs_sheet: true
+
+# দাম ও যোগাযোগ আন্দাজে লিখবেন না। ফাঁকা রাখুন, পরে বসান।
+price: ""
+contact: ""
