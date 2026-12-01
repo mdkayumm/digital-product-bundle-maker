@@ -1,0 +1,8 @@
+# Output and local files — never committed.
+my-bundle/
+bundle.zip
+*.zip
+__pycache__/
+_clips/
+sheets/
+config.yaml
